@@ -71,7 +71,7 @@ The canonical text on what a verified packet proves and does not prove is in [pi
 ## Action interface
 
 ```yaml
-- uses: luckyPipewrench/pipelock-agent-egress-action@8f1894db09ec98d0bcbc46d0cc1cedffe5e5b504 # v0.1.0
+- uses: pipelab-org/pipelock-agent-egress-action@8f1894db09ec98d0bcbc46d0cc1cedffe5e5b504 # v0.1.0
   with:
     script-path: "./ci/agent-review.sh"
     pipelock-bin: "/usr/local/bin/pipelock"
@@ -86,16 +86,16 @@ The canonical text on what a verified packet proves and does not prove is in [pi
 
 ```yaml
 # Full-length commit SHA (recommended for security-sensitive workflows)
-uses: luckyPipewrench/pipelock-agent-egress-action@8f1894db09ec98d0bcbc46d0cc1cedffe5e5b504 # v0.1.0
+uses: pipelab-org/pipelock-agent-egress-action@8f1894db09ec98d0bcbc46d0cc1cedffe5e5b504 # v0.1.0
 
 # Precise tag (cryptographically signed, but tags are mutable in git)
-uses: luckyPipewrench/pipelock-agent-egress-action@v0.1.0
+uses: pipelab-org/pipelock-agent-egress-action@v0.1.0
 
 # Floating-minor (auto-pulls v0.1.x patches)
-uses: luckyPipewrench/pipelock-agent-egress-action@v0.1
+uses: pipelab-org/pipelock-agent-egress-action@v0.1
 
 # Floating-major (auto-pulls v0.x features, breaks at v1.0.0)
-uses: luckyPipewrench/pipelock-agent-egress-action@v0
+uses: pipelab-org/pipelock-agent-egress-action@v0
 ```
 
 All four forms currently point to the same v0.1.0 commit. Full-length commit SHA is the only form git treats as immutable. Short SHAs are prefix identifiers and tags can be repointed; for an evidence-bearing action, use the full SHA and update by hand when a new release ships.
