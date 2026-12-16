@@ -1,4 +1,4 @@
-# Pipelock Agent Egress Action
+# Pipelock Agent Egress Control
 
 [![CI](https://github.com/pipelab-org/pipelock-agent-egress-action/actions/workflows/ci.yml/badge.svg)](https://github.com/pipelab-org/pipelock-agent-egress-action/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/pipelab-org/pipelock-agent-egress-action/actions/workflows/codeql.yml/badge.svg)](https://github.com/pipelab-org/pipelock-agent-egress-action/actions/workflows/codeql.yml)
